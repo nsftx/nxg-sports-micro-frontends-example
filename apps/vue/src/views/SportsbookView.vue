@@ -18,7 +18,7 @@ onBeforeMount(async () => {
     <header>Sportsbook</header>
     <div class="sportsbook-content">
       <nsftx-sports-web id="sportsbook">
-        // eslint-disable-next-line vue/no-deprecated-slot-attribute
+        <!-- eslint-disable-next-line vue/no-deprecated-slot-attribute -->
         <div class="nsftx-sportsbook-footer" slot="nsftxFooter">
           <span>Copyright © 2026</span>
         </div>

@@ -13,5 +13,5 @@
     "build:vue": "pnpm --filter nxg-sports-micro-frontends-vue-example build",
     "build:vanilla": "pnpm --filter nxg-sports-micro-frontends-vanilla-example build"
   },
-  "packageManager": "pnpm@10.18.2"
+  "packageManager": "pnpm@12.23.0"
 }

@@ -1,12 +1,13 @@
 <script>
-import { onMount } from 'svelte';
-import { goto } from '$app/navigation';
-import { loadMicroFrontendModule } from '@nsftx/nxg-sports-micro-frontends-example-shared/integrator';
+	import { onMount } from 'svelte';
+	import { goto } from '$app/navigation';
+	import { resolve } from '$app/paths';
+	import { loadMicroFrontendModule } from '@nsftx/nxg-sports-micro-frontends-example-shared/integrator';
 
-onMount(async () => {
-	const { registerRecommendedBetslipsWidget } = await loadMicroFrontendModule();
-	if (!customElements.get('recommended-betslips')) registerRecommendedBetslipsWidget({});
-});
+	onMount(async () => {
+		const { registerRecommendedBetslipsWidget } = await loadMicroFrontendModule();
+		if (!customElements.get('recommended-betslips')) registerRecommendedBetslipsWidget({});
+	});
 </script>
 
 <div class="home-container">
@@ -16,7 +17,9 @@ onMount(async () => {
 	</header>
 
 	<nav class="navigation">
-		<button class="nav-button" on:click={() => goto('/sportsbook')}>Go to Sportsbook</button>
+		<button class="nav-button" on:click={() => goto(resolve('/sportsbook'))}>
+			Go to Sportsbook
+		</button>
 	</nav>
 
 	<main class="content">
